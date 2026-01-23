@@ -48,7 +48,7 @@
   },
   "type": "module",
   "dependencies": {
-    "@floating-ui/dom": "^1.7.0",
+    "@floating-ui/dom": "^1.7.4",
     "clsx": "^2.1.1",
     "cn": "^0.1.1",
     "date-fns": "^4.1.0",
